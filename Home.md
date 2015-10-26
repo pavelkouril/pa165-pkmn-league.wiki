@@ -27,6 +27,7 @@ K získání přístupu do pokémonové ligy musejí nejprve trenéři získat u
 
 > Odznak lze získat poražením vůdce stadionu, který je také trenérem. Odznak bude obsahovat *stadion původu* a *trenéra, který jej získal*. Pokud je vůdce trenérem daného stadionu nesmí získat jeho odznak. 
 
+- ID: int
 - gym: Gym
 - trainer: Trainer
 
@@ -43,8 +44,8 @@ K získání přístupu do pokémonové ligy musejí nejprve trenéři získat u
 
 > Každý pokémon bude mít **jméno**, **přezdívku**, **typ**, **úroveň** a *příslušnost ke konkrétnímu trenérovi*.
 
-- ID
-- name 
+- ID: int
+- name: string
 - nickname: string (nullable)
 - type: string
 - level: int (1-100)
@@ -54,5 +55,6 @@ K získání přístupu do pokémonové ligy musejí nejprve trenéři získat u
 
 > Každý stadion bude mít **město** ve kterém leží, **typové zaměření** a *trenéra, který je vůdcem stadionu*. 
 
+- ID: int
 - city: string
 - type: string
