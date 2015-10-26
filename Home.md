@@ -4,18 +4,36 @@ K získání přístupu do pokémonové ligy musejí nejprve trenéři získat u
 
 # Entity
 
-## Odznak
+## Badge
 
 > Odznak lze získat poražením vůdce stadionu, který je také trenérem. Odznak bude obsahovat *stadion původu* a *trenéra, který jej získal*. Pokud je vůdce trenérem daného stadionu nesmí získat jeho odznak. 
 
-## Trenér
+- gym: Gym
+- trainer: Trainer
+
+## Trainer
 
 > Aplikace bude sloužit k evidenci jednotlivých trenérů, odznaků které získali, stadionů a pokémonů náležících trenérům. U jednotlivých trenérů pak bude uchováno **jméno**, **příjmení** a **datum narození**.
 
-## Pokémon
+- ID: int
+- name: string
+- surname: string
+- dateOfBirth: Date
+
+## Pokemon
 
 > Každý pokémon bude mít **jméno**, **přezdívku**, **typ**, **úroveň** a *příslušnost ke konkrétnímu trenérovi*.
 
-## Stadion
+- ID
+- name 
+- nickname: string (nullable)
+- type: string
+- level: int (1-100)
+- trainer: Trainer
+
+## Gym
 
 > Každý stadion bude mít **město** ve kterém leží, **typové zaměření** a *trenéra, který je vůdcem stadionu*. 
+
+- city: string
+- type: string
