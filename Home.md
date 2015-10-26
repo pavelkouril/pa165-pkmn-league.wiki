@@ -58,3 +58,4 @@ K získání přístupu do pokémonové ligy musejí nejprve trenéři získat u
 - ID: int
 - city: string
 - type: string
+- trainer: Trainer
