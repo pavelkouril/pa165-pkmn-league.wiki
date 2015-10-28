@@ -45,9 +45,11 @@ K získání přístupu do pokémonové ligy musejí nejprve trenéři získat u
 > Každý pokémon bude mít **jméno**, **přezdívku**, **typ**, **úroveň** a *příslušnost ke konkrétnímu trenérovi*.
 
 - ID: int
-- name: string
+- speciesId: int
+- speciesName: string
 - nickname: string (nullable)
-- type: string
+- primaryType: PokemonType
+- secondaryType: PokemonType
 - level: int (1-100)
 - trainer: Trainer
 
@@ -58,4 +60,4 @@ K získání přístupu do pokémonové ligy musejí nejprve trenéři získat u
 - ID: int
 - city: string
 - type: string
-- trainer: Trainer
+- leader: Trainer
