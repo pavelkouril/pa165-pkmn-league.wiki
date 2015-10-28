@@ -1,3 +1,3 @@
 # Use Case diagram
-[[images/useCaseDiagram.jpg]]
+![](images/classDiagram.jpg)
 # Class diagram 
