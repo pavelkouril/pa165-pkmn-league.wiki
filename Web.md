@@ -5,11 +5,11 @@ Stránky:
 - ~~Hlavní strana (Pavel)~~
 - ~~Přidání Pokémona (Dominik + Pavel)~~
 - ~~Založení stadionu (Dominik + Pavel)~~
+- ~~Seznam ostatních trenérů (Pavel)~~
 - Registrace (Zuzka)
 - Udělení odznaku (Zuzka)
 - Seznam Pokémonů (Dominik + Pavel + ?)
 - Úprava Pokémona 
-- Seznam ostatních trenérů
 
 ## Zbývá
 
@@ -30,7 +30,3 @@ Možnost změny přezdívky, tzn. pouze jedno formulářové políčko.
 ### Udělení odznaku
 
 Pouze pro Gym Leadera. Políčka formuláře: select box s trenérem kterému se uděluje odznak.
-
-### Seznam ostatních trenérů (Pavel)
-
-Seznam ostatních trenérů, jméno, jejich email, a počet chycených pokémonů (popř. možná ikonky všech pokémonů v tabulce za sebou?).
