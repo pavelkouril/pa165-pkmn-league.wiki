@@ -3,10 +3,10 @@ Stránky:
 - ~~Logout~~ (Olda)
 - Registrace
 - Hlavní strana
-- Přidání Pokémona (Dominik + ?)
+- ~~Přidání Pokémona (Dominik + Pavel)~~
 - Seznam Pokémonů (Dominik + ?)
 - Úprava Pokémona 
-- Založení stadionu (Dominik + ?)
+- ~~Založení stadionu (Dominik + Pavel)~~
 - Udělení odznaku
 - Seznam všech stadiónů (Dominik + ?)
 - Seznam ostatních trenérů
@@ -23,21 +23,15 @@ Po přihlášení se člověk dostane na hlavní stranu, kde vidí přehled svý
 
 U přehledu odznaků bude ověřování podmínky zda už může jít do ligy (= má 8 různých odznaků).
 
-### Přidání Pokémona (Dominik)
+### Seznam Pokémonů (Dominik + ?)
 
-Když trenér chytí Pokémona, přidá jej do seznamu Pokémonů. Formuláře bude obsahvoat základní údaje o pkmn.
+Zde trenér vidí všechny pokémony, kteří mu patří. Možnost zvýšit level pokémona o 1 (rozmezí levelu 1-100) pomocí kliknutí na tlačítko a smazání Pokémona (vypuštění do přírody).
 
-### Seznam Pokémonů (Dominik)
-
-Zde trenér vidí všechny pokémony, kteří mu patří. Možnost zvýšit level pokémona o 1 (rozmezí levelu 1-100) pomocí kliknutí na tlačítko.
+Chybí smazání a zvýšení levelu.
 
 ### Úprava pokémona
 
 Možnost změny přezdívky, tzn. pouze jedno formulářové políčko.
-
-### Založení stadionu (Dominik)
-
-Pouze pro trenéra. Každý trenér si může založit vlastní stadion, zase pomocí formuláře. Pokud bude mít vlastní stadion, otevře se mu další podstránka, udělení odznaku.
 
 ### Udělení odznaku
 
@@ -46,6 +40,8 @@ Pouze pro Gym Leadera. Políčka formuláře: select box s trenérem kterému se
 ### Seznam stadionů
 
 Seznam všech dostupných stadiónů s vyznačenými těmi, ze kterých už máme odznak.
+
+Chybí kontrola zda máme z daného stadionu odznak.
 
 ### Seznam ostatních trenérů
 
