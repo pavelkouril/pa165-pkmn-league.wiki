@@ -16,6 +16,10 @@ U přehledu odznaků bude ověřování podmínky zda už může jít do ligy (=
 
 Když trenér chytí Pokémona, přidá jej do seznamu Pokémonů. Formuláře bude obsahvoat základní údaje o pkmn.
 
+## Seznam Pokémonů
+
+Zde trenér vidí všechny pokémony, kteří mu patří.
+
 ## Založení stadionu
 
 Každý trenér si může založit vlastní stadion, zase pomocí formuláře. Pokud bude mít vlastní stadion, otevře se mu další podstránka, udělení odznaku.
