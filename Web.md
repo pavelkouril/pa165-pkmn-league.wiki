@@ -31,6 +31,6 @@ Možnost změny přezdívky, tzn. pouze jedno formulářové políčko.
 
 Pouze pro Gym Leadera. Políčka formuláře: select box s trenérem kterému se uděluje odznak.
 
-### Seznam ostatních trenérů
+### Seznam ostatních trenérů (Pavel)
 
 Seznam ostatních trenérů, jméno, jejich email, a počet chycených pokémonů (popř. možná ikonky všech pokémonů v tabulce za sebou?).
