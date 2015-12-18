@@ -14,21 +14,21 @@ Stránky:
 
 ## Zbývá
 
-### Registrace
+### Registrace (Zuzka)
 
 Jediná stránka dostupná bez přihlášení. Pro založení trenéra, políčka formuláře: jméno, datum narození (přes datepicker), email, heslo (2x, jedenkrát pro kontrolu)
 
-### Hlavní strana
+### Hlavní strana (Pavel)
 
 Po přihlášení se člověk dostane na hlavní stranu, kde vidí přehled svých pokémonů a získaných odznaků a tlačítko s přidáním nového Pokémona.
 
 U přehledu odznaků bude ověřování podmínky zda už může jít do ligy (= má 8 různých odznaků).
 
-### Přidání Pokémona
+### Přidání Pokémona (Dominik)
 
 Když trenér chytí Pokémona, přidá jej do seznamu Pokémonů. Formuláře bude obsahvoat základní údaje o pkmn.
 
-### Seznam Pokémonů
+### Seznam Pokémonů (Dominik)
 
 Zde trenér vidí všechny pokémony, kteří mu patří. Možnost zvýšit level pokémona o 1 (rozmezí levelu 1-100) pomocí kliknutí na tlačítko.
 
@@ -36,7 +36,7 @@ Zde trenér vidí všechny pokémony, kteří mu patří. Možnost zvýšit leve
 
 Možnost změny přezdívky, tzn. pouze jedno formulářové políčko.
 
-### Založení stadionu
+### Založení stadionu (Dominik)
 
 Pouze pro trenéra. Každý trenér si může založit vlastní stadion, zase pomocí formuláře. Pokud bude mít vlastní stadion, otevře se mu další podstránka, udělení odznaku.
 
