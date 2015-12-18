@@ -1,14 +1,14 @@
 Stránky:
 - ~~Přihlášení (Olda + Pavel)~~
 - ~~Logout (Olda)~~
-- Registrace
-- Hlavní strana
+- ~~Seznam všech stadiónů (Dominik + Pavel)~~
+- ~~Hlavní strana (Pavel)~~
 - ~~Přidání Pokémona (Dominik + Pavel)~~
-- Seznam Pokémonů (Dominik + ?)
-- Úprava Pokémona 
 - ~~Založení stadionu (Dominik + Pavel)~~
-- Udělení odznaku
-- Seznam všech stadiónů (Dominik + ?)
+- Registrace (Zuzka)
+- Udělení odznaku (Zuzka)
+- Seznam Pokémonů (Dominik + Pavel + ?)
+- Úprava Pokémona 
 - Seznam ostatních trenérů
 
 ## Zbývá
