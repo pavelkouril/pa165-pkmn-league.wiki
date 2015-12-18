@@ -1,6 +1,6 @@
 Stránky:
-- ~~Přihlášení~~
-- ~~Logout~~
+- ~~Přihlášení~~ (Olda + Pavel)
+- ~~Logout~~ (Olda)
 - Registrace
 - Hlavní strana
 - Přidání Pokémona
