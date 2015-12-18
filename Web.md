@@ -1,6 +1,6 @@
 Stránky:
-- ~~Přihlášení~~ (Olda + Pavel)
-- ~~Logout~~ (Olda)
+- ~~Přihlášení (Olda + Pavel)~~
+- ~~Logout (Olda)~~
 - Registrace
 - Hlavní strana
 - ~~Přidání Pokémona (Dominik + Pavel)~~
