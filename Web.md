@@ -3,12 +3,12 @@ Stránky:
 - ~~Logout~~ (Olda)
 - Registrace
 - Hlavní strana
-- Přidání Pokémona
-- Seznam Pokémonů
-- Úprava Pokémona
-- Založení stadionu
+- Přidání Pokémona (Dominik + ?)
+- Seznam Pokémonů (Dominik + ?)
+- Úprava Pokémona 
+- Založení stadionu (Dominik + ?)
 - Udělení odznaku
-- Seznam všech stadiónů
+- Seznam všech stadiónů (Dominik + ?)
 - Seznam ostatních trenérů
 - Detail ostatního trenéra
 
