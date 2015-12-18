@@ -10,7 +10,6 @@ Stránky:
 - Udělení odznaku
 - Seznam všech stadiónů (Dominik + ?)
 - Seznam ostatních trenérů
-- Detail ostatního trenéra
 
 ## Zbývá
 
